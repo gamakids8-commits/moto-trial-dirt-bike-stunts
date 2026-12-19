@@ -4,7 +4,8 @@ Master the dirt. Conquer every obstacle. Become a trial legend.
 
 Moto Trial is an exciting motorcycle trial game developed by GaMa Games for Android. Test your riding skills, overcome challenging obstacles, perform precise jumps, and race against time across unique environments.
 
-""Google Play" (https://img.shields.io/badge/Google_Play-Download_Now-34A853?style=for-the-badge&logo=google-play)" (https://play.google.com/store/apps/details?id=com.gamagames.mototrial)
+""Google Play" (https://img.shields.io/badge/Google_Play-Download_Now
+(https://play.google.com/store/apps/details?id=com.gamagames.mototrial)
 
 🎮 Game Features
 
